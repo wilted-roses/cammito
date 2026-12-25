@@ -7,5 +7,5 @@ eㅤnameㅤ∿ㅤbday
 labelㅤ~ㅤpronounㅤ໒꒱
 
 ꉂ(˵˃ ᗜ ˂˵)ㅤ
-linkㅤ
-link
+<a href="https://google.com">link</a>ㅤ
+<a href="https://google.com">link</a>
