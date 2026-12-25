@@ -2,10 +2,10 @@
 
 image
 
-eㅤnameㅤ౨ৎㅤbday
+eㅤnameㅤ∿ㅤbday
 
-labelㅤ~ㅤpronounㅤdiv
+labelㅤ~ㅤpronounㅤ໒꒱
 
-kaoㅤ
+ꉂ(˵˃ ᗜ ˂˵)ㅤ
 linkㅤ
 link
